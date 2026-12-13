@@ -1,23 +1,18 @@
 # Python Terminal Password Manager
 
-A lightweight, terminal-based password manager written in Python. This project demonstrates core Python concepts such as file handling, dictionaries, loops, conditional statements, and using built-in modules (`random`, `string`, `os`).
+A beginner project to practise file handling, dictionaries, loops and functions in Python.
+
+**Warning:** passwords are stored as plain text in `passwords.txt`. Do not use it for real passwords.
 
 ## Features
+- Save, view, update and delete a password for a website
+- Generate a random password
 
-- **Save Password:** Store credentials for a website in a local file.
-- **View Passwords:** Display all saved websites and their corresponding passwords.
-- **Generate Random Password:** Automatically generate a secure, 8-character password consisting of uppercase/lowercase letters, numbers, and symbols.
-- **Update Password:** Change the stored password for an existing website.
-- **Delete Password:** Remove a website and its credentials completely.
+## Run
+```bash
+git clone https://github.com/anujag12/Python-password-manager.git
+cd Python-password-manager
+python password_manager.py
+```
 
-## Technologies Used
-
-- **Python 3.x**
-- Standard Libraries: `os`, `random`, `string` (No external dependencies required)
-
-## Installation & Usage
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YourUsername/python-password-manager.git](https://github.com/YourUsername/python-password-manager.git)
-   cd python-password-manager
+No external libraries needed.
